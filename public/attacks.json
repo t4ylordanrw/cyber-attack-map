@@ -1,5 +1,65 @@
 [
   {
+    "id": 99,
+    "category": "Private Organisation",
+    "title": "College Board Account and Financial Aid Systems Breach",
+    "location": "New York, New York, United States",
+    "lat": 40.7146,
+    "lng": -74.0154,
+    "date": "2026-11-27",
+    "description": "College Board detected unauthorised activity on 27 November after students reported unexpected password changes; attackers accessed its account registration and CSS Profile financial aid application systems.",
+    "impact": "Unauthorised password resets and access to student names and email addresses; investigation ongoing into what else was accessed.",
+    "source": "BleepingComputer — https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  {
+    "id": 100,
+    "category": "Government / Public Sector",
+    "title": "Hong Kong Construction Industry Council App Breach",
+    "location": "Hong Kong",
+    "lat": 22.3027,
+    "lng": 114.1772,
+    "date": "2026-11-27",
+    "description": "Hong Kong's Construction Industry Council detected unauthorised access to its CIC App server on 27 November and suspended the app; police and the privacy commissioner were notified.",
+    "impact": "Names, dates of birth, gender, phone numbers and ID document numbers of about 500,000 registered construction workers may be exposed; no financial data involved.",
+    "source": "RTHK — https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm"
+  },
+  {
+    "id": 101,
+    "category": "Private Organisation",
+    "title": "Jagex RuneScape Account Security Breach",
+    "location": "Cambridge, United Kingdom",
+    "lat": 52.2053,
+    "lng": 0.1218,
+    "date": "2026-11-28",
+    "description": "Jagex detected unauthorised access on 28 November and took Jagex Account login servers offline for most of the day, halting RuneScape and Old School RuneScape logins.",
+    "impact": "Email addresses, hashed passwords and authenticator data may have been taken; Jagex reset every player's 2FA tokens. No game progress or payment data reported affected.",
+    "source": "RuneScape News — https://secure.runescape.com/m=news/november-28-downtime"
+  },
+  {
+    "id": 102,
+    "category": "Private Organisation",
+    "title": "Danawa Price-Comparison Site Member Data Leak",
+    "location": "Seoul, South Korea",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "date": "2026-11-25",
+    "description": "Danawa operator Connectwave confirmed unauthorised external access on 25 November; the service was shut down on 26 November and only partially restored on 29 November.",
+    "impact": "Members' names, account IDs, mobile and landline numbers leaked; passwords and payment details reportedly not affected. Number of victims undisclosed.",
+    "source": "Chosun Ilbo — https://www.chosun.com/economy/tech_it/2026/11/29/F3OKMNQBY5G4PFWMJX5XEZ5OIQ/"
+  },
+  {
+    "id": 103,
+    "category": "Private Organisation",
+    "title": "Felissimo Email System Unauthorised Access",
+    "location": "Kobe, Japan",
+    "lat": 34.6901,
+    "lng": 135.1955,
+    "date": "2026-11-28",
+    "description": "Japanese mail-order retailer Felissimo disclosed unauthorised access between 23 and 24 November to systems supporting email distribution and former web services.",
+    "impact": "Up to 1.66 million email addresses and data from older services may have been exposed; no misuse confirmed.",
+    "source": "Felissimo — https://www.felissimo.co.jp/company/contents/press/news/hotline261128/"
+  },
+  {
     "id": 89,
     "category": "Government / Public Sector",
     "title": "US Air Force Cloud One Platform Breach",
