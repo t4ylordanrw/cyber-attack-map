@@ -1,5 +1,77 @@
 [
   {
+    "id": 121,
+    "category": "Government / Public Sector",
+    "title": "Global Affairs Canada: 125,000 Files Breached Including NEXCOL Export Portal",
+    "location": "Ottawa, Canada",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "date": "2026-12-01",
+    "description": "Canada's Foreign Minister Anita Anand said an estimated 125,000 Global Affairs Canada documents were breached in a series of attacks attributed to malicious actors using AI-enabled tools; the New Export Controls Online (NEXCOL) permit portal was among the targets and was taken offline.",
+    "impact": "About 125,000 files breached affecting an estimated 4,600 people and entities, all of whom were notified; NEXCOL temporarily offline.",
+    "source": "Al Jazeera — https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+  },
+  {
+    "id": 122,
+    "category": "Government / Public Sector",
+    "title": "New Zealand MFAT Delivery-Partner System Breach",
+    "location": "Wellington, New Zealand",
+    "lat": -41.2865,
+    "lng": 174.7762,
+    "date": "2026-12-02",
+    "description": "New Zealand's Ministry of Foreign Affairs and Trade disclosed unauthorised access, detected during testing on 22 November, to an externally operated system used to manage delivery partners in its International Development Cooperation Programme.",
+    "impact": "Supplier/partner contact details, contract information and in some cases bank account details may have been compromised; affected partners contacted. MFAT says other systems were not affected.",
+    "source": "RNZ — https://www.rnz.co.nz/news/politics/2957174/mfat-hit-by-cyber-attack"
+  },
+  {
+    "id": 123,
+    "category": "Financial",
+    "title": "Seven Large Hong Kong Insurers' Databases Compromised",
+    "location": "Hong Kong",
+    "lat": 22.2793,
+    "lng": 114.1628,
+    "date": "2026-12-02",
+    "description": "Hong Kong Insurance Authority chief executive Clement Cheung said the databases of at least seven relatively large insurers were compromised in a wave of 'ferocious' cyberattacks over roughly three weeks, and ordered an immediate industry-wide scan.",
+    "impact": "At least seven large insurers' databases compromised; industry-wide scan under way with results expected within days.",
+    "source": "RTHK — https://news.rthk.hk/rthk/en/component/k2/1880039-20261202.htm"
+  },
+  {
+    "id": 124,
+    "category": "Financial",
+    "title": "Hanwha Life Direct-Sales Website Breach",
+    "location": "Seoul, South Korea",
+    "lat": 37.5219,
+    "lng": 126.9245,
+    "date": "2026-12-01",
+    "description": "South Korean insurer Hanwha Life detected unauthorised access to its direct-sales website on 30 November, blocked the attacker's IP and suspended the site for inspection.",
+    "impact": "Names, dates of birth, addresses and gender of 288 people (169 customers and 119 insurance agents) leaked; investigation into further exposure ongoing.",
+    "source": "Businesskorea — https://www.businesskorea.co.kr/news/articleView.html?idxno=282678"
+  },
+  {
+    "id": 125,
+    "category": "Private Organisation",
+    "title": "Epson Data Exposed via Notion / Fireworks AI Breach",
+    "location": "Suwa, Nagano, Japan",
+    "lat": 36.0391,
+    "lng": 138.1142,
+    "date": "2026-12-01",
+    "description": "Seiko Epson said information it handled may have leaked through Notion, the cloud service it uses internally, after Notion notified it that third-party provider Fireworks AI had suffered unauthorised access.",
+    "impact": "Potential exposure of personal information of Epson customers and business partners; scope under review and reported to Japan's Personal Information Protection Commission.",
+    "source": "Epson — https://corporate.epson/en/news/info-261201.html"
+  },
+  {
+    "id": 126,
+    "category": "Private Organisation",
+    "title": "Musashino University School Group Ransomware Data Theft",
+    "location": "Tokyo, Japan",
+    "lat": 35.73,
+    "lng": 139.542,
+    "date": "2026-11-30",
+    "description": "The school group running Musashino University began notifying people on 30 November after a forensic review of a ransomware intrusion detected in June confirmed data theft, likely via a VPN weakness and improperly obtained credentials.",
+    "impact": "Personal data of 8,242 people stolen (students, staff and business contacts), including names, contact details, grades and some bank-account information; data appeared on the attackers' site.",
+    "source": "IPCrime — https://www.ipcrime.com/2026/12/01/musashino-university-school-group-ransomware-notifies-8242-people/"
+  },
+  {
     "id": 114,
     "category": "Financial",
     "title": "NH Investment & Securities Cyberattack Data Leak",
