@@ -1,5 +1,65 @@
 [
   {
+    "id": 153,
+    "category": "Technology / Supply Chain",
+    "title": "Mixpanel Discloses New Security Breach Impacting Customers",
+    "location": "San Francisco, California, USA",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "date": "2026-12-05",
+    "description": "Analytics platform Mixpanel said threat actors exploited a vulnerability in third-party open-source software used by its web application to gain unauthorized access to its systems; the incident began earlier in the week and affected a subset of customers.",
+    "impact": "Mixpanel patched the flaw, signed out all users, rotated internal credentials, disabled project API secret authentication for its export and query APIs and revoked third-party OAuth app access. It has not said how many customers were affected or what data was exposed.",
+    "source": "BleepingComputer — https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  {
+    "id": 154,
+    "category": "Government / Public Sector",
+    "title": "China-Linked Hackers Likely Breached US Agencies Using AI Tool",
+    "location": "Washington, D.C., USA",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "date": "2026-12-04",
+    "description": "The New York Times reported, citing US officials, that China-affiliated hackers most likely used the AI hacking tool Artex to carry out recent intrusions into federal networks, including systems at the CIA, FBI and the Agriculture Department.",
+    "impact": "A separate breach at the CIA, NGA and ODNI exposed some unclassified information from an open-source intelligence analysis system; officials said classified material and critical capabilities were not affected. The FBI issued an advisory warning about Artex.",
+    "source": "Quartz (reporting The New York Times) — https://qz.com/china-linked-hackers-likely-breached-us-agencies-ai-tool-120426"
+  },
+  {
+    "id": 155,
+    "category": "Healthcare",
+    "title": "Monash IVF Patient Data Copied After Social Engineering Attack",
+    "location": "Melbourne, Australia",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "date": "2026-12-03",
+    "description": "Australian fertility provider Monash IVF said attackers copied patient health and treatment information after gaining access to its IT environment through social engineering and a separate website vulnerability, identified between 1 and 2 December 2026.",
+    "impact": "Copied data may include names, contact details, dates of birth, Medicare numbers and other government identifiers, and bank and financial details for some people. Shares were placed in a trading halt; clinics continued operating normally.",
+    "source": "iTnews — https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868"
+  },
+  {
+    "id": 156,
+    "category": "Healthcare",
+    "title": "Proliance Surgeons Data Breach Affects 1.69 Million",
+    "location": "Seattle, Washington, USA",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "date": "2026-12-02",
+    "description": "Seattle-based surgical care provider Proliance Surgeons told the Oregon Department of Justice that a breach dating back to July 30 and discovered on September 2 affected 1,689,801 individuals. The Payouts King ransomware group claimed the attack.",
+    "impact": "Exposed data includes names, dates of birth, medical record numbers, clinical and diagnostic information, insurance details and, for some, Social Security numbers. Payouts King claimed to have stolen over 6 TB of data and its listing indicates the data was published.",
+    "source": "SecurityWeek — https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+  },
+  {
+    "id": 157,
+    "category": "Healthcare",
+    "title": "Sunnybrook Health Sciences Centre Confirms Data Stolen in Cyberattack",
+    "location": "Toronto, Ontario, Canada",
+    "lat": 43.7223,
+    "lng": -79.3762,
+    "date": "2026-12-02",
+    "description": "Toronto's Sunnybrook Health Sciences Centre said it was alerted on October 29 to a cyber incident affecting some technology systems and identified unauthorized access to a portion of its network, which was contained.",
+    "impact": "The hospital confirmed data was stolen and is still identifying affected individuals; patient care continued uninterrupted. The incident was reported to police and Ontario's privacy commissioner.",
+    "source": "Canadian Healthcare Technology — https://www.canhealth.com/2026/12/02/sunnybrook-hit-by-cyber-attack-hospital-says/"
+  },
+  {
     "id": 144,
     "category": "Healthcare",
     "title": "Roche Investigates Possible Cyberattack After Inception Data Theft Claim",
