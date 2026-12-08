@@ -1990,5 +1990,101 @@
     "description": "570 GB of data including customer engagement reports exfiltrated.",
     "impact": "Consulting supply-chain data theft.",
     "source": "Red Hat"
+  },
+  {
+    "id": 167,
+    "category": "Private Organisation",
+    "title": "Woolworths Shuts Down Online Shopping After Second Cyberattack",
+    "location": "Sydney, Australia",
+    "lat": -33.7331,
+    "lng": 150.9536,
+    "date": "2026-12-08",
+    "description": "Days after disclosing a breach of a database holding up to 14 million customers' details, Woolworths detected another cybersecurity incident and took online services offline to isolate affected systems.",
+    "impact": "Online shopping and Everyday Rewards suspended for Woolworths Supermarkets in Australia and New Zealand, BIG W and Milkrun; stores remain open. Investigation with the Australian Signals Directorate under way.",
+    "source": "BleepingComputer — https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+  },
+  {
+    "id": 168,
+    "category": "Technology / Supply Chain",
+    "title": "Fortra Revokes All Cobalt Strike Licences After AI-Driven Cyberattack",
+    "location": "Eden Prairie, Minnesota, USA",
+    "lat": 44.8547,
+    "lng": -93.4708,
+    "date": "2026-12-08",
+    "description": "Fortra disclosed an 'AI-driven cybersecurity event', taking the Cobalt Strike download server offline and disabling external-facing services for Cobalt Strike, Brand Protection, Suspicious Email Analysis and Cloud Email Protection.",
+    "impact": "All Cobalt Strike licence keys revoked and new licences being reissued with version 4.13.1; Fortra says there is no evidence customer data was compromised.",
+    "source": "BleepingComputer — https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+  },
+  {
+    "id": 169,
+    "category": "Private Organisation",
+    "title": "AARP Takes Systems Offline Over AI-Related Security Concerns",
+    "location": "Washington, D.C., USA",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "date": "2026-12-07",
+    "description": "After days of website login problems, AARP confirmed it deliberately took some online systems offline as a precaution while it strengthens safeguards amid rapid changes in AI.",
+    "impact": "Member account access, AARP Rewards, online membership renewals and some event registrations disrupted, with no timeline for restoration.",
+    "source": "BleepingComputer — https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+  },
+  {
+    "id": 170,
+    "category": "Technology / Supply Chain",
+    "title": "HashiCorp GitHub Breach Exposes Software Release-Signing Keys",
+    "location": "San Francisco, California, USA",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "date": "2026-12-05",
+    "description": "On 5 December two compromised HashiCorp bot accounts pushed credential-stealing GitHub Actions workflows to 12 repositories, including Vault, Packer and the major Terraform cloud providers.",
+    "impact": "Production and staging release keys, signing service credentials, an Artifactory token, a Terraform Registry sync token and GitHub tokens likely stolen, raising software supply-chain risk.",
+    "source": "BleepingComputer — https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  {
+    "id": 171,
+    "category": "Critical Infrastructure",
+    "title": "NRG Energy Discloses Customer Data Theft",
+    "location": "Houston, Texas, USA",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "date": "2026-12-04",
+    "description": "US power company NRG Energy told the SEC that hackers stole company data including customer and prospective customer information; LockBit had listed subsidiary Direct Energy on its leak site on 30 November.",
+    "impact": "Names, addresses and dates of birth may be exposed; power generation and customer service unaffected. LockBit threatens to publish data on 15 December.",
+    "source": "SecurityWeek — https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+  },
+  {
+    "id": 172,
+    "category": "Government / Public Sector",
+    "title": "UN Refugee Agency Health Platform Breach Exposes 660,000 People",
+    "location": "Geneva, Switzerland",
+    "lat": 46.2044,
+    "lng": 6.1432,
+    "date": "2026-12-04",
+    "description": "UNHCR said attackers exploited a vulnerability in its Integrated Refugee Health Information System (iRHIS), exposing personal data of people across 11 countries in Africa and Asia.",
+    "impact": "660,000 people affected, 140,000 with sensitive health information exposed; residents of countries including Bangladesh, Ethiopia, Kenya and South Sudan impacted.",
+    "source": "The Record — https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
+  },
+  {
+    "id": 173,
+    "category": "Government / Public Sector",
+    "title": "Greece Takes myAADE Tax Portal Offline Amid Cyberattack on State IT",
+    "location": "Athens, Greece",
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "date": "2026-12-05",
+    "description": "Greek authorities are investigating an ongoing cyberattack on state IT infrastructure supporting online tax services and hundreds of government applications; detected Friday 4 December.",
+    "impact": "The myAADE tax portal was offline for nearly three hours; citizens advised to change Taxisnet passwords. No evidence yet of personal data leakage.",
+    "source": "The Record — https://therecord.media/greece-tax-portal-myaade-disruption"
+  },
+  {
+    "id": 174,
+    "category": "Healthcare",
+    "title": "Hong Kong Baptist Hospital Website Data Breach Under Investigation",
+    "location": "Kowloon Tong, Hong Kong",
+    "lat": 22.3367,
+    "lng": 114.1797,
+    "date": "2026-12-06",
+    "description": "Hong Kong's Department of Health opened an investigation after Hong Kong Baptist Hospital reported unauthorised access to personal data on its website, separate from two breaches reported in November.",
+    "impact": "Names, sex, dates of birth, phone numbers, addresses and emails accessed; hospital ordered to submit a detailed report within four weeks.",
+    "source": "DataBreaches.net (HK Government) — https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/"
   }
 ]
