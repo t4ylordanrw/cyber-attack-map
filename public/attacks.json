@@ -2242,5 +2242,101 @@
     "description": "The New York City Employees' Retirement System (NYCERS) said member data was stolen during a ransomware attack on an unnamed third-party vendor; the INC Ransom group reportedly claimed the attack.",
     "impact": "The number of affected members and the types of data exposed have not yet been disclosed; NYCERS is working with the vendor and law enforcement.",
     "source": "The Record — https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+  },
+  {
+    "id": 188,
+    "category": "Government / Public Sector",
+    "title": "Hackers Breach Two US Cyber Command Networks",
+    "location": "Fort Meade, Maryland, USA",
+    "lat": 39.1086,
+    "lng": -76.7431,
+    "date": "2026-12-10",
+    "description": "A foreign adversary recently gained access to two internal US Cyber Command networks, according to sources cited by NBC News, while a separate attack targeted software platforms used by the Pentagon.",
+    "impact": "The Defense Department paused some software development work and took some unclassified systems down temporarily, saying critical mission capabilities and classified networks were unaffected.",
+    "source": "NBC News — https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
+  },
+  {
+    "id": 189,
+    "category": "Critical Infrastructure",
+    "title": "Changi Airport Hack Steals Data of 1.7 Million Passengers",
+    "location": "Singapore",
+    "lat": 1.3644,
+    "lng": 103.9915,
+    "date": "2026-12-10",
+    "description": "Changi Airport Group said attackers stole personal data tied to flight bookings, including passport information, from airport support systems. The intrusion was first detected on 6 December.",
+    "impact": "About 1.7 million passengers affected; no critical airport systems were hit, flights operated normally, and no card or banking details are believed compromised.",
+    "source": "BBC News — https://www.bbc.com/news/articles/cmde1j27l2r8o"
+  },
+  {
+    "id": 190,
+    "category": "Private Organisation",
+    "title": "Atlas Kitchen Breach Exposes Data of 340,000 Singapore Diners",
+    "location": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "date": "2026-12-10",
+    "description": "An unauthorised party used stolen Atlas access credentials on 27-28 November to retrieve diner order records from 74 merchant accounts on the restaurant operating platform.",
+    "impact": "Names, emails, mobile numbers, payment method labels and order details of about 340,000 diners were accessed, and the data has been misused in scam messages.",
+    "source": "CNA — https://www.channelnewsasia.com/singapore/atlas-kitchen-cybersecurity-breach-data-6694886"
+  },
+  {
+    "id": 191,
+    "category": "Private Organisation",
+    "title": "DHL Group Investigates Unauthorised Data Access via Two Internal Accounts",
+    "location": "Bonn, Germany",
+    "lat": 50.7374,
+    "lng": 7.0982,
+    "date": "2026-12-10",
+    "description": "DHL Group said a third party used two compromised internal user accounts to access and download internal information, plus a limited amount of business customer and employee data.",
+    "impact": "Access has been contained and affected parties are being informed; DHL says operations and services were not affected.",
+    "source": "DHL Group — https://group.dhl.com/en/media-relations/press-releases/2026/statement-regarding-an-unauthorized-third-party-data-access.html"
+  },
+  {
+    "id": 192,
+    "category": "Government / Public Sector",
+    "title": "UK Labour Party Takes Digital Tools Offline After Cyber Incident",
+    "location": "London, United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "date": "2026-12-09",
+    "description": "Britain's governing Labour Party said it was investigating a cyber incident affecting some systems and took its digital campaigning and membership tools offline, including Labour One, Contact Creator and Doorstep.",
+    "impact": "The party is still establishing whether member and supporter data was affected; the NCSC is supporting the response and the ICO is being notified.",
+    "source": "The Record — https://therecord.media/uk-labour-party-cyberattack"
+  },
+  {
+    "id": 193,
+    "category": "Private Organisation",
+    "title": "Bunnings Discloses Breach of 70,000 Customer and Supplier Records",
+    "location": "Melbourne, Australia",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "date": "2026-12-10",
+    "description": "Wesfarmers told the Australian Stock Exchange that hardware chain Bunnings suffered a cybersecurity incident, amid a wave of attacks on Australian companies.",
+    "impact": "About 70,000 customer and supplier records were accessed.",
+    "source": "The Guardian — https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis"
+  },
+  {
+    "id": 194,
+    "category": "Government / Public Sector",
+    "title": "Queensland Justice Department Hit by Cyber Incident",
+    "location": "Brisbane, Australia",
+    "lat": -27.4698,
+    "lng": 153.0251,
+    "date": "2026-12-10",
+    "description": "The Queensland government confirmed a malicious actor may have obtained information in a cyber incident targeting the state justice department; the Queensland parliament also briefly took its website down after attempted attacks.",
+    "impact": "The amount and type of data involved has not been disclosed.",
+    "source": "The Guardian — https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis"
+  },
+  {
+    "id": 195,
+    "category": "Government / Public Sector",
+    "title": "Australian Attorney-General's Department Confirms Breach of Dispute Resolution Register",
+    "location": "Canberra, Australia",
+    "lat": -35.2809,
+    "lng": 149.13,
+    "date": "2026-12-11",
+    "description": "The federal attorney-general's department confirmed unauthorised access to personal information in the family dispute resolution register, as Australia's wave of cyberattacks spread to a federal department.",
+    "impact": "The register holds information on about 2,500 family dispute resolution practitioners.",
+    "source": "The Guardian — https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis"
   }
 ]
